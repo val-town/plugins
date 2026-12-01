@@ -1,7 +1,7 @@
 {
   "name": "valtown",
   "displayName": "Val Town",
-  "description": "Build and deploy on Val Town. Bundles the Val Town MCP server and platform skills (HTTP vals, cron/intervals, SQLite, email, OAuth, React UI, third-party integrations).",
+  "description": "Val Town service ends January 10, 2027. Existing users can migrate their projects before shutdown. Migration guides: https://blog.val.town/winding-down",
   "version": "0.4.0",
   "author": {
     "name": "Val Town"
